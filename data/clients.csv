@@ -1,0 +1,104 @@
+Client,Age,Income,Investment,Risk,Portfolio_Return,Strategy,Goal
+John1,25,800000,100000,High,18.5,Aggressive,Capital Preservation
+Sarah2,34,1200000,250000,Medium,12.4,Balanced,High Returns
+David3,52,600000,400000,Low,7.2,Conservative,Children Education
+Emma4,29,1500000,300000,High,20.1,Aggressive,Wealth Creation
+Michael5,45,900000,180000,Medium,10.8,Balanced,Long-Term Growth
+Sophia6,38,1100000,220000,Low,8.4,Conservative,High Returns
+Daniel7,31,1400000,350000,High,22.5,Aggressive,Wealth Growth
+Olivia8,27,750000,120000,Medium,11.6,Balanced,Children Education
+James9,50,500000,450000,Low,6.9,Conservative,Wealth Growth
+Ava10,24,950000,200000,High,19.3,Aggressive,Long-Term Growth
+John11,28,850000,130000,High,17.2,Aggressive,Long-Term Growth
+Sarah12,36,1250000,270000,Medium,13.1,Balanced,High Returns
+David13,55,650000,420000,Low,6.8,Conservative,Stable Income
+Emma14,30,1550000,310000,High,21.4,Aggressive,Wealth Growth
+Michael15,46,920000,185000,Medium,10.2,Balanced,Wealth Growth
+Sophia16,39,1120000,225000,Low,8.1,Conservative,Retirement
+Daniel17,33,1450000,360000,High,23.2,Aggressive,Retirement
+Olivia18,29,770000,125000,Medium,11.1,Balanced,Stable Income
+James19,53,520000,460000,Low,7.0,Conservative,Retirement
+Ava20,26,980000,210000,High,18.9,Aggressive,Capital Preservation
+John21,27,820000,110000,High,17.8,Aggressive,Wealth Creation
+Sarah22,35,1210000,260000,Medium,12.9,Balanced,High Returns
+David23,54,610000,410000,Low,7.4,Conservative,Capital Preservation
+Emma24,31,1510000,320000,High,20.9,Aggressive,Children Education
+Michael25,47,930000,190000,Medium,10.6,Balanced,Stable Income
+Sophia26,40,1130000,230000,Low,8.7,Conservative,Long-Term Growth
+Daniel27,34,1460000,370000,High,22.8,Aggressive,Long-Term Growth
+Olivia28,30,780000,130000,Medium,11.9,Balanced,Capital Preservation
+James29,51,530000,470000,Low,6.5,Conservative,Wealth Creation
+Ava30,25,990000,220000,High,19.7,Aggressive,Capital Preservation
+John31,29,840000,140000,High,18.1,Aggressive,Wealth Growth
+Sarah32,37,1260000,275000,Medium,13.3,Balanced,High Returns
+David33,56,670000,430000,Low,7.1,Conservative,Wealth Creation
+Emma34,32,1560000,330000,High,21.7,Aggressive,Stable Income
+Michael35,48,940000,195000,Medium,10.4,Balanced,Wealth Growth
+Sophia36,41,1140000,235000,Low,8.3,Conservative,Retirement
+Daniel37,35,1470000,380000,High,23.5,Aggressive,Stable Income
+Olivia38,31,790000,135000,Medium,11.4,Balanced,Children Education
+James39,52,540000,480000,Low,6.7,Conservative,Capital Preservation
+Ava40,27,995000,230000,High,19.5,Aggressive,Retirement
+John41,26,810000,105000,High,17.6,Aggressive,Retirement
+Sarah42,38,1270000,280000,Medium,13.0,Balanced,Retirement
+David43,57,680000,440000,Low,7.5,Conservative,Wealth Growth
+Emma44,33,1570000,340000,High,22.0,Aggressive,Retirement
+Michael45,49,950000,200000,Medium,10.9,Balanced,Capital Preservation
+Sophia46,42,1150000,240000,Low,8.5,Conservative,Wealth Creation
+Daniel47,36,1480000,390000,High,23.1,Aggressive,High Returns
+Olivia48,32,800000,140000,Medium,12.0,Balanced,Long-Term Growth
+James49,53,550000,490000,Low,6.6,Conservative,Stable Income
+Ava50,28,1000000,240000,High,19.8,Aggressive,Wealth Creation
+John51,25,800000,100000,High,18.5,Aggressive,Wealth Creation
+Sarah52,34,1200000,250000,Medium,12.4,Balanced,Retirement
+David53,52,600000,400000,Low,7.2,Conservative,High Returns
+Emma54,29,1500000,300000,High,20.1,Aggressive,Long-Term Growth
+Michael55,45,900000,180000,Medium,10.8,Balanced,Capital Preservation
+Sophia56,38,1100000,220000,Low,8.4,Conservative,Retirement
+Daniel57,31,1400000,350000,High,22.5,Aggressive,Wealth Creation
+Olivia58,27,750000,120000,Medium,11.6,Balanced,Children Education
+James59,50,500000,450000,Low,6.9,Conservative,Children Education
+Ava60,24,950000,200000,High,19.3,Aggressive,Stable Income
+John61,28,850000,130000,High,17.2,Aggressive,Long-Term Growth
+Sarah62,36,1250000,270000,Medium,13.1,Balanced,Long-Term Growth
+David63,55,650000,420000,Low,6.8,Conservative,Retirement
+Emma64,30,1550000,310000,High,21.4,Aggressive,Retirement
+Michael65,46,920000,185000,Medium,10.2,Balanced,Wealth Creation
+Sophia66,39,1120000,225000,Low,8.1,Conservative,Stable Income
+Daniel67,33,1450000,360000,High,23.2,Aggressive,High Returns
+Olivia68,29,770000,125000,Medium,11.1,Balanced,Capital Preservation
+James69,53,520000,460000,Low,7.0,Conservative,Long-Term Growth
+Ava70,26,980000,210000,High,18.9,Aggressive,Children Education
+John71,27,820000,110000,High,17.8,Aggressive,Wealth Creation
+Sarah72,35,1210000,260000,Medium,12.9,Balanced,Stable Income
+David73,54,610000,410000,Low,7.4,Conservative,Stable Income
+Emma74,31,1510000,320000,High,20.9,Aggressive,Long-Term Growth
+Michael75,47,930000,190000,Medium,10.6,Balanced,Wealth Growth
+Sophia76,40,1130000,230000,Low,8.7,Conservative,Children Education
+Daniel77,34,1460000,370000,High,22.8,Aggressive,Wealth Growth
+Olivia78,30,780000,130000,Medium,11.9,Balanced,Children Education
+James79,51,530000,470000,Low,6.5,Conservative,Retirement
+Ava80,25,990000,220000,High,19.7,Aggressive,Retirement
+John81,29,840000,140000,High,18.1,Aggressive,Children Education
+Sarah82,37,1260000,275000,Medium,13.3,Balanced,Capital Preservation
+David83,56,670000,430000,Low,7.1,Conservative,Stable Income
+Emma84,32,1560000,330000,High,21.7,Aggressive,Capital Preservation
+Michael85,48,940000,195000,Medium,10.4,Balanced,Retirement
+Sophia86,41,1140000,235000,Low,8.3,Conservative,Stable Income
+Daniel87,35,1470000,380000,High,23.5,Aggressive,Long-Term Growth
+Olivia88,31,790000,135000,Medium,11.4,Balanced,High Returns
+James89,52,540000,480000,Low,6.7,Conservative,Long-Term Growth
+Ava90,27,995000,230000,High,19.5,Aggressive,Wealth Growth
+John91,26,810000,105000,High,17.6,Aggressive,Wealth Growth
+Sarah92,38,1270000,280000,Medium,13.0,Balanced,Stable Income
+David93,57,680000,440000,Low,7.5,Conservative,Children Education
+Emma94,33,1570000,340000,High,22.0,Aggressive,Stable Income
+Michael95,49,950000,200000,Medium,10.9,Balanced,Children Education
+Sophia96,42,1150000,240000,Low,8.5,Conservative,Stable Income
+Daniel97,36,1480000,390000,High,23.1,Aggressive,Stable Income
+Olivia98,32,800000,140000,Medium,12.0,Balanced,Capital Preservation
+James99,53,550000,490000,Low,6.6,Conservative,High Returns
+Ava100,28,1000000,240000,High,19.8,Aggressive,Long-Term Growth
+Harsha Vardhan,23,600000,150000,High,13.99,Aggressive,Stable Income
+Ram charan sai ,18,5000000,1000000,Medium,9.0,Balanced,Stable Income
+venkata sai teja ,18,500000,100000,High,8.0,Aggressive,High Returns
