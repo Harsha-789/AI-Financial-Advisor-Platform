@@ -1,18 +1,20 @@
 # AI Financial Advisor Platform
 
 ## Overview
+
 AI-powered financial advisor platform designed to improve advisor productivity, client engagement, portfolio intelligence, and compliance management using AI, NLP, RAG, and predictive analytics.
 
 ---
 
 ## Problem Statement
+
 Financial advisors work with fragmented systems such as CRM platforms, portfolio systems, market research tools, and compliance systems. This causes delayed responses, inefficient workflows, inconsistent compliance, and missed investment opportunities.
 
 This project provides a unified AI-powered advisor concierge platform to solve these challenges.
 
 ---
 
-## Key Features
+# Key Features
 
 - Advisor Dashboard
 - Client 360 Summary
@@ -32,38 +34,38 @@ This project provides a unified AI-powered advisor concierge platform to solve t
 
 ---
 
-## Technologies Used
+# Technologies Used
 
-### Frontend
+## Frontend
 - Streamlit
 
-### Backend
+## Backend
 - Python
 
-### AI / NLP
+## AI / NLP
 - Ollama
 - Phi3 LLM
 - spaCy NER
 
-### Vector Database
+## Vector Database
 - ChromaDB
 
-### Embeddings
+## Embeddings
 - nomic-embed-text
 
-### Graph Models
+## Graph Models
 - NetworkX
 
-### Data Analytics
+## Data Analytics
 - Pandas
 - Matplotlib
 
-### Market Data
+## Market Data
 - yFinance
 
 ---
 
-## AI/ML Capabilities
+# AI/ML Capabilities
 
 - Retrieval-Augmented Generation (RAG)
 - Named Entity Recognition (NER)
@@ -75,7 +77,7 @@ This project provides a unified AI-powered advisor concierge platform to solve t
 
 ---
 
-## Security & Governance
+# Security & Governance
 
 - Role-Based Access Control
 - Client-Level Access Isolation
@@ -85,7 +87,7 @@ This project provides a unified AI-powered advisor concierge platform to solve t
 
 ---
 
-## Future Scope
+# Future Scope
 
 - AWS Cloud Deployment
 - Salesforce CRM Integration
@@ -95,9 +97,104 @@ This project provides a unified AI-powered advisor concierge platform to solve t
 
 ---
 
-## How to Run
+# Project Architecture
 
-### Install Dependencies
+The platform integrates:
+- AI-powered advisory workflows
+- RAG document intelligence
+- NLP entity extraction
+- predictive analytics
+- graph relationship modeling
+- governance and compliance controls
+
+into a unified financial advisor ecosystem.
+
+---
+
+# How to Run
+
+## Step 1 — Clone Repository
+
+```bash
+git clone https://github.com/Harsha-789/AI-Financial-Advisor-Platform.git
+```
+
+---
+
+## Step 2 — Install Dependencies
 
 ```bash
 pip install -r requirements.txt
+```
+
+---
+
+## Step 3 — Install Ollama
+
+Download and install Ollama:
+
+https://ollama.com
+
+---
+
+## Step 4 — Pull Phi3 Model
+
+```bash
+ollama pull phi3
+```
+
+---
+
+## Step 5 — Run Phi3 Model
+
+```bash
+ollama run phi3
+```
+
+Keep this terminal running.
+
+---
+
+## Step 6 — Run Streamlit Application
+
+Open another terminal and run:
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# Important Note
+
+This project uses a locally hosted Phi3 Large Language Model through Ollama for privacy-focused offline AI inference.
+
+The evaluator must run:
+
+```bash
+ollama run phi3
+```
+
+before launching the Streamlit application.
+
+---
+
+# Modules Included
+
+- Dashboard Module
+- AI Chatbot
+- RAG PDF Analyzer
+- NER Model
+- Graph Relationship Model
+- Predictive Recommendation Engine
+- Monitoring Dashboard
+- Audit Logging
+- Anomaly Detection
+- Stock Market Tracker
+- AWS Architecture View
+
+---
+
+# Author
+
+Harsha Vardhan
