@@ -179,6 +179,31 @@ before launching the Streamlit application.
 
 ---
 
+# Demo Login Credentials
+
+## Advisor Access
+Username: admin  
+Password: admin123  
+Role: Advisor
+
+---
+
+## Compliance Access
+Username: admin  
+Password: admin123  
+Role: Compliance
+
+---
+
+## Client Access
+Username: Any Client Name  
+Password: client123  
+Role: Client
+
+Example:  
+Username: Harsha Vardhan  
+Password: client123
+
 # Modules Included
 
 - Dashboard Module
